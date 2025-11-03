@@ -29,7 +29,7 @@
          <dependency>
             <groupId>com.microsoft.sqlserver</groupId>
             <artifactId>mssql-jdbc</artifactId>
-            <version>6.1.0.jre8</version>
+            <version>10.2.4.jre8</version>
         </dependency> 
         <!-- https://mvnrepository.com/artifact/com.oracle.jdbc/ojdbc8 -->
          <!--Oracle Driver JDBC-->
